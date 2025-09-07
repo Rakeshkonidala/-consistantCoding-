@@ -1,0 +1,2 @@
+# -consistantCoding-
+coding purpose
